@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none" role="img" aria-label="AQuA">
+  <defs>
+    <clipPath id="sphere">
+      <circle cx="128" cy="128" r="107"/>
+    </clipPath>
+    <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="128" y1="21" x2="128" y2="120">
+      <stop offset="0" stop-color="#BBE2FF"/>
+      <stop offset="0.72" stop-color="#BCE1FF"/>
+      <stop offset="1" stop-color="#B8DAFF"/>
+    </linearGradient>
+    <linearGradient id="water" gradientUnits="userSpaceOnUse" x1="128" y1="97" x2="128" y2="235">
+      <stop offset="0" stop-color="#95A5FF"/>
+      <stop offset="0.1" stop-color="#80A2FE"/>
+      <stop offset="0.24" stop-color="#729DFE"/>
+      <stop offset="0.42" stop-color="#5393FB"/>
+      <stop offset="0.6" stop-color="#3886F7"/>
+      <stop offset="0.93" stop-color="#2C7BF3"/>
+      <stop offset="1" stop-color="#2876F1"/>
+    </linearGradient>
+    <filter id="wave-glow" x="0" y="70" width="256" height="80" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <path id="wave-body" d="M20 99C42 106 62 116 84 116C116 116 138 97 170 97C194 97 214 108 236 114V240H20Z"/>
+  </defs>
+
+  <g clip-path="url(#sphere)">
+    <rect width="256" height="256" fill="url(#sky)"/>
+    <use href="#wave-body" fill="#95A5FF" opacity="0.45" filter="url(#wave-glow)"/>
+    <use href="#wave-body" fill="url(#water)"/>
+    <circle cx="101" cy="162" r="24" fill="#FFFFFF"/>
+    <circle cx="154.5" cy="175.5" r="17.3" fill="#FFFFFF"/>
+  </g>
+</svg>
